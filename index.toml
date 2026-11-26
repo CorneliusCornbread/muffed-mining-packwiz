@@ -2497,11 +2497,6 @@ hash = "c0611d8448bc043f372a008a435e14aa238ba8fca52fd1d79634424576ea9e12"
 metafile = true
 
 [[files]]
-file = "mods/living-horizon.pw.toml"
-hash = "1f2f27bccc03e6ad1c3cfadf744c96b9241f1dc9735c9e70004c47f69b882115"
-metafile = true
-
-[[files]]
 file = "mods/lmft.pw.toml"
 hash = "35725a7bee95c5f0df1eeccd3ed406036c35fae26a7d7864fae1127a85957fdb"
 metafile = true
