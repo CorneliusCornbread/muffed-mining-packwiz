@@ -42,3 +42,5 @@ protectDragonFromEndermen = true
 #
 # Default: true
 loudDestruction = true
+#Complete list of blocks protected from dragon destruction. Replaces the default list; an empty list disables this immunity. Use block IDs such as minecraft:bedrock or block tags such as #minecraft:logs. Other destruction settings still apply. Unknown IDs/tags match nothing; malformed entries are ignored with a warning. Changes apply when this config reloads.
+dragonImmuneBlocks = ["minecraft:barrier", "minecraft:bedrock", "minecraft:command_block", "minecraft:repeating_command_block", "minecraft:chain_command_block", "minecraft:structure_block", "minecraft:jigsaw", "minecraft:moving_piston", "minecraft:end_portal", "minecraft:end_portal_frame", "minecraft:end_gateway", "minecraft:respawn_anchor"]

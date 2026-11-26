@@ -12,7 +12,10 @@
 *.md
 
 # Ignore temp files
+*debug.json
 config/spark/tmp/
+config/euphoria_patcher/.data.json
+config/livinghorizon/
 
 # Ignore client configs
 config/litematica/
@@ -28,3 +31,8 @@ config/chunksmith/worldgen-faults.txt
 config/chunksmith/tasks/
 config/Veinminer/update/
 config/cubes_without_borders.json
+config/cwb.json
+config/flerovium.json
+config/iris.properties
+config/livinghorizon.json
+config/Veinminer/client_patterns.json

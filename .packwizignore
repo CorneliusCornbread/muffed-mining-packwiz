@@ -9,10 +9,6 @@ LICENSE
 # Ignore in dev datapacks folder
 datapacks-src/
 
-# Ignore temp files
-config/spark/tmp/
-config/almostunified/debug.json
-
 # Ignore generic client configs
 *client.json
 *client.toml
@@ -25,6 +21,12 @@ config/almostunified/debug.json
 
 # Ignore documentation created by the client
 *.md
+
+# Ignore temp files
+*debug.json
+config/spark/tmp/
+config/euphoria_patcher/.data.json
+config/livinghorizon/
 
 # Specific mod client configs
 config/DistantHorizons.toml
@@ -41,3 +43,8 @@ config/chunksmith/worldgen-faults.txt
 config/chunksmith/tasks/
 config/Veinminer/update/
 config/cubes_without_borders.json
+config/cwb.json
+config/flerovium.json
+config/iris.properties
+config/livinghorizon.json
+config/Veinminer/client_patterns.json

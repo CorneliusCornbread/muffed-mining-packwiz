@@ -1,12 +1,12 @@
 	[blocks.display]
 		enable_cutting_board = true
-		enable_dipping = true
 		enable_generic_display = true
+		generic_display_exclude = ["tag:c:tools"]
+		enable_display_interactions = true
 		# Default: 4000
 		# Range: 1000 ~ 16000
-		small_bowl_capacity_mb = 4000
-		dipping_exclude = []
-		generic_display_exclude = ["tag:c:tools"]
+		large_bowl_capacity_mb = 4000
+		display_interactions_exclude = []
 
 		[blocks.storage.cloth_sack]
 			cloth_sack_allow_food = false
@@ -55,7 +55,16 @@
 	[items.effects]
 		category_overrides = []
 		item_overrides = ["caramel_popcorn|minecraft:luck|600|0", "caramel_popcorn|minecraft:strength|600|0", "chocolate_dried_coffee_beans|comfort|1200|0", "chocolate_dried_coffee_beans|minecraft:haste|600|0", "coffee_toffee_fudge|comfort|600|0", "coffee_toffee_fudge|lightning|1200|0", "coffee_toffee_fudge|minecraft:haste|600|0", "coffee_toffee_fudge|sugar_rush|1200|0", "coffee_toffee|comfort|600|0", "coffee_toffee|lightning|600|0", "coffee_toffee|minecraft:haste|600|0", "dark_chocolate_dried_coffee_beans|comfort|1200|0", "dark_chocolate_dried_coffee_beans|minecraft:haste|600|0", "dragon_burger_crimson_fungus|explosion|1200|0", "dragon_burger_crimson_fungus|minecraft:absorption|6000|0", "dragon_burger_crimson_fungus|minecraft:fire_resistance|1200|0", "dragon_burger_crimson_fungus|nourishment|3600|0", "dragon_burger_crimson_fungus|satiated_shield|1200|0", "dragon_burger_warped_fungus|explosion|1200|0", "dragon_burger_warped_fungus|minecraft:absorption|6000|0", "dragon_burger_warped_fungus|minecraft:jump_boost|1200|0", "dragon_burger_warped_fungus|minecraft:slow_falling|1200|0", "dragon_burger_warped_fungus|nourishment|3600|0", "dragon_burger_warped_fungus|satiated_shield|1200|0", "dragon_burger|explosion|1200|0", "dragon_burger|minecraft:absorption|1200|0", "dragon_burger|nourishment|1200|0", "eggplant_burger_lettuce|nourishment|3600|0", "eggplant_burger_tomato|nourishment|3600|0", "eggplant_burger|nourishment|1200|0", "eggplant_cheeseburger_lettuce_tomato|nourishment|6000|0", "eggplant_cheeseburger_lettuce|nourishment|6000|0", "eggplant_cheeseburger_tomato|nourishment|6000|0", "eggplant_cheeseburger|nourishment|3600|0", "endermite_meatball_sandwich|minecraft:regeneration|1200|0", "endermite_meatball_sandwich|nourishment|1200|0", "endermite_meatball_sandwich|rest|1200|0", "endermite_meatball_stick_1|minecraft:regeneration|1200|0", "endermite_meatball_stick_1|nourishment|600|0", "endermite_meatball_stick_1|rest|1200|0", "endermite_meatball_stick_2|minecraft:regeneration|3600|0", "endermite_meatball_stick_2|nourishment|1200|0", "endermite_meatball_stick_2|rest|1200|0", "endermite_meatball_stick_3|minecraft:regeneration|6000|0", "endermite_meatball_stick_3|nourishment|3600|0", "endermite_meatball_stick_3|rest|4800|0", "hamburger_peanut_butter_bacon|nourishment|600|0", "hamburger_peanut_butter|nourishment|600|0", "marshmallow_coffee_toffee_fudge|comfort|600|0", "marshmallow_coffee_toffee_fudge|minecraft:haste|600|0", "marshmallow_coffee_toffee_fudge|sugar_rush|1200|0", "pasta_plate_eggplant|nourishment|1200|0", "pasta_plate_eggplant|satiation|1200|0", "pasta_plate_endermite_meatballs_tomato_sauce|nourishment|3600|0", "pasta_plate_endermite_meatballs_tomato_sauce|rest|6000|0", "pasta_plate_endermite_meatballs_tomato_sauce|satiation|1200|0", "pasta_plate_endermite_meatballs|nourishment|1200|0", "pasta_plate_endermite_meatballs|rest|4800|0", "pasta_plate_endermite_meatballs|satiation|1200|0", "pasta_plate_strider_meatballs_tomato_sauce|nourishment|3600|0", "pasta_plate_strider_meatballs_tomato_sauce|satiation|1200|0", "pasta_plate_strider_meatballs|nourishment|1200|0", "pasta_plate_strider_meatballs|satiation|1200|0", "peanut_butter_apple_jam_sandwich|comfort|600|0", "peanut_butter_apple_jam_sandwich|nourishment|1200|0", "peanut_butter_chorus_fruit_jam_sandwich|comfort|600|0", "peanut_butter_chorus_fruit_jam_sandwich|nourishment|1200|0", "peanut_butter_melon_jam_sandwich|comfort|600|0", "peanut_butter_melon_jam_sandwich|nourishment|1200|0", "small_endermite_meatballs|minecraft:regeneration|600|0", "small_endermite_meatballs|nourishment|600|0", "small_endermite_meatballs|rest|600|0", "small_strider_meatballs|minecraft:fire_resistance|600|0", "small_strider_meatballs|nourishment|600|0", "strider_meatball_sandwich|minecraft:fire_resistance|1200|0", "strider_meatball_sandwich|nourishment|1200|0", "strider_meatball_stick_1|minecraft:fire_resistance|1200|0", "strider_meatball_stick_1|nourishment|600|0", "strider_meatball_stick_2|minecraft:fire_resistance|3600|0", "strider_meatball_stick_2|nourishment|1200|0", "strider_meatball_stick_3|minecraft:fire_resistance|6000|0", "strider_meatball_stick_3|nourishment|3600|0", "ube_cream_ube_cupcake|comfort|600|0", "white_chocolate_dried_coffee_beans|comfort|1200|0", "white_chocolate_dried_coffee_beans|minecraft:haste|600|0"]
+		enable_default_effects = true
+		stack_duration = true
+		# Default: 36000
+		# Range: 0 ~ 1728000
+		max_stacked_duration = 36000
 
 	[items.remainders]
 		enable_egg_impact_remainder = true
 		crafting_remainders = ["minecraft:egg|createfood:eggshell", "createfood:cake_batter_bucket|minecraft:bucket", "createfood:chocolate_cake_batter_bucket|minecraft:bucket", "createfood:ube_cake_batter_bucket|minecraft:bucket"]
+
+	[compat.create]
+		expanded_basin_fluids = true
+		basin_fluid_items = true
