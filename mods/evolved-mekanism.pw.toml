@@ -1,13 +1,13 @@
 name = "Evolved Mekanism"
-filename = "Evolved Mekanism-1.21.1-1.2.1-fix3.jar"
+filename = "Evolved Mekanism-1.21.1-1.3.0-fix1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/BLOykUqo/versions/3vuQZTlx/Evolved%20Mekanism-1.21.1-1.2.1-fix3.jar"
+url = "https://cdn.modrinth.com/data/BLOykUqo/versions/jEyvXXE7/Evolved%20Mekanism-1.21.1-1.3.0-fix1.jar"
 hash-format = "sha512"
-hash = "c6287fb022caa3ac94fc547b158d8d22e66dc10d803709ef006267a6493cc71acbf6047122dd2a8df87923589701c61cb7b584cad38f17750cba882bb971ad28"
+hash = "1bef23d6bc42ad438f38e5022eb0aea581a1cb6643c6146c37f39259870fc1038451ba2ca5f2eea2cb5ed9a9d4d769954378171563399d96aea0de713e2c5fd5"
 
 [update]
 [update.modrinth]
 mod-id = "BLOykUqo"
-version = "3vuQZTlx"
+version = "jEyvXXE7"

@@ -1,13 +1,13 @@
 name = "Straw Bed Backport"
-filename = "strawbed-neoforge-1.0.8+mc1.21.1.jar"
+filename = "strawbed-neoforge-1.0.9+mc1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/1CtqTjfI/versions/xsQDfjOJ/strawbed-neoforge-1.0.8%2Bmc1.21.1.jar"
+url = "https://cdn.modrinth.com/data/1CtqTjfI/versions/6B0I0wNx/strawbed-neoforge-1.0.9%2Bmc1.21.1.jar"
 hash-format = "sha512"
-hash = "8d34ac2cacf77272d6bebe5be22c6ab56141cf5c01ececfb69378125d11927f5c34692482c5731e0bceaf39c103c7edea1710f531fc0b5c6494d3cdf970cb21b"
+hash = "52418528301610220ed3052e0f3ab4691832b84bc2d366f206fc861a9763c2a247e476257f8a3d329086abf03322d94e0872bb74aebf27629232ee1a6fda24da"
 
 [update]
 [update.modrinth]
 mod-id = "1CtqTjfI"
-version = "xsQDfjOJ"
+version = "6B0I0wNx"
