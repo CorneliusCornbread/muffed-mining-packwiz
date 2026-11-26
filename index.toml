@@ -1634,7 +1634,7 @@ hash = "87ac79cc39932cb173e963dfdee9f9791b73a108dc15d3dde23730b77052f9c8"
 
 [[files]]
 file = "latest.log"
-hash = "9d000f34bc7849d3f3b8bfc8d1c3a1826b446a9fb42a367e8408e25b572987c1"
+hash = "df720359976aa14f7eec9c1f45ded482cbcea65f5677369a2c089e053e638586"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -2283,7 +2283,7 @@ metafile = true
 
 [[files]]
 file = "mods/flerovium.pw.toml"
-hash = "20513e4a2c2606a25599ed98ee7d10147ce1c795449729472cb80d2ba755327d"
+hash = "4ae505d63fe067cdf0bbc364283eb0e5d90ebdb409cf1633326d10cfdeea28a8"
 metafile = true
 
 [[files]]
@@ -2758,7 +2758,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "e666e398b550d5720947f7b3255980386d6ef030c6a878721fa16143c0cdae5e"
+hash = "baa8f9de56727cc61ab901708a29896bd64889525f2b59cb838fc0dde7467ea6"
 metafile = true
 
 [[files]]
@@ -2883,12 +2883,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "7d386f0b8631b2c4525df73f9b5e92d18b12390da1b4c734c3c68ab32eb43309"
+hash = "bb91192115a88cbdacb97223adf921bb966331b5fc31464e64722cb2fa469642"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "7a4a1168bd7c0ccb003a9612d9f119c6b9b4a8093bed048ff9c05e7d11651336"
+hash = "00e3ac3ebc54ea61f44cffa73f38d082cfa5b85dd9e79f2fd05d0d9e93bf9fc4"
 metafile = true
 
 [[files]]
