@@ -1,13 +1,13 @@
 name = "Polymorph+"
-filename = "polymorph_plus-neoforge-1.4.2+1.21.1.jar"
+filename = "polymorph_plus-neoforge-1.5.1+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/3uT4J18I/versions/35rd3PLa/polymorph_plus-neoforge-1.4.2%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/3uT4J18I/versions/Cd7WvViA/polymorph_plus-neoforge-1.5.1%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "a277fc680d575ca5d01c37ebac74c89030ec8486cbff88a0d88bc7ac1f421abf7739d28f9c808a0f7b5f5c7c962c0fd6675ae89d495a1bde21c3a090f4759b36"
+hash = "27359d150ac5cb39c215ce0aabebb9031e9658bdccbcc9169ea5938f145aa6a0b97b1c5aaa9a5d830b0a04096aa5a9023e5798175080f5439d99f4c2b180573d"
 
 [update]
 [update.modrinth]
 mod-id = "3uT4J18I"
-version = "35rd3PLa"
+version = "Cd7WvViA"

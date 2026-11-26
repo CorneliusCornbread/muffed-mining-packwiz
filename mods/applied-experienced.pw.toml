@@ -1,13 +1,13 @@
 name = "Applied Experienced"
-filename = "applied-experienced-1.21.1-1.3.2.jar"
+filename = "applied-experienced-1.21.1-1.4.0-build-15.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/yKwUnZCV/versions/OIa8aSku/applied-experienced-1.21.1-1.3.2.jar"
+url = "https://cdn.modrinth.com/data/yKwUnZCV/versions/19kiWz3o/applied-experienced-1.21.1-1.4.0-build-15.jar"
 hash-format = "sha512"
-hash = "7ae46ba4167c928087a2084eb651f2bb87e39e2bdf48c361febac32eaa8cc985b16304ae1d493e8dd07848665897041cda0ab180ab67c24a09ff03690832a4c4"
+hash = "d5b9b05b3988c08c4dec05d916cfad5e3a4b5d46e984d659ed3ec3964caadc39e97ab234d6102dad2f56f1cfeb3ae1191d3f751b1f1cb7066c36ea97e8262895"
 
 [update]
 [update.modrinth]
 mod-id = "yKwUnZCV"
-version = "OIa8aSku"
+version = "19kiWz3o"

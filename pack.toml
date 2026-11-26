@@ -1,16 +1,16 @@
 name = "Muffed Mining"
 author = "CorneliusCorn"
-version = "4.0.0"
+version = "4.2.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "256446edd8f91950138fccfd2b3eb085750240bd715536f826deaa4ed2369ab6"
+hash = "01ece1f6738c40e771dd8833bd81d7638f8d21e2bff0a249587763db9ff38f8f"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.262"
+neoforge = "21.1.267"
 
 [options]
 datapack-folder = "datapacks"

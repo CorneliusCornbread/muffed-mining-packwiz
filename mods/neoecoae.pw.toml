@@ -1,13 +1,13 @@
 name = "Neo Eco AE Extension"
-filename = "neoecoae-21.2.11.jar"
+filename = "neoecoae-21.3.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/udZtKfzP/versions/dpuG3DRu/neoecoae-21.2.11.jar"
+url = "https://cdn.modrinth.com/data/udZtKfzP/versions/vBDKqp5n/neoecoae-21.3.0.jar"
 hash-format = "sha512"
-hash = "056ebd8469b8763280c15d254d2038c0f75bde51585dbb01d8de7705a0413330af439884eea1b995622289bc519ce15788ae7c843029a9b28ef8ba218c548560"
+hash = "d73c33cce23cb6124cdc8dce95754ac3f8488305846532683e79cab4e6a9e587886f1edea3e16f77b9286a342210f5bc56ba6c864f4a1478ec01e1030dd48a77"
 
 [update]
 [update.modrinth]
 mod-id = "udZtKfzP"
-version = "dpuG3DRu"
+version = "vBDKqp5n"
